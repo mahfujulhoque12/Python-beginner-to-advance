@@ -1,10 +1,11 @@
-marks ={
-    "Badon":100,
-    "Ara":100,
-    "Mahfuj":"80"
-}
+# for i in range(100):
+#     if(i ==34):
+#         break
+#     print(i)
 
-print(marks, type(marks))
-print(marks["Badon"])
-print(marks.items())
-print(marks.keys())
+
+
+for i in range(15):
+    if(i ==8):
+        continue
+    print(i)
